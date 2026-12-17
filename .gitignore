@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.claude/
+desktop.ini
+Thumbs.db
